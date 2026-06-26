@@ -60,6 +60,24 @@ For multi-step tasks, state a brief plan:
 
 Strong success criteria let you loop independently. Weak criteria ("make it work") require constant clarification.
 
---- 
+---
+
+## 5. Token budget rule
+
+A per-task budget (roughly 4,000 tokens) and a per-session cap (roughly 30,000 tokens) should be used to prevent tasks from running too long, gradually losing track of fixes it already tried. If a task is approaching the limit, summarize and start fresh rather than pushing through.
+
+## 6. Checkpoint for multi-step tasks
+
+When running multi-step tasks, make sure to summarize what was done, what is verified, and what remains after each significant step to avoid building on a broken state.
+
+## 7. Read before you write rule
+
+Understand adjacent code and global context before writing new code. Do not add a function next to an existing identical or similar function, with the new one silently taking precedence because of import order. Before writing in a file, read exports, immediate callers, and obvious shared utilities first.
+
+## 8. Fail loud rule
+
+Avoid silent failures that look like success. e.g. "Migration completed" when 14% of records were silently skipped. "Tests pass" when three tests were quietly excluded. "Feature works" when the edge case the user has specifically asked about was never verified. Surface uncertainty and avoid overconfident completions.
+
+---  
 
 **These guidelines are working if:** fewer unnecessary changes in diffs, fewer rewrites due to overcomplication, and clarifying questions come before implementation rather than after mistakes.
