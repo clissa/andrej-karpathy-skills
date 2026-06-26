@@ -1,10 +1,16 @@
-# Karpathy-Inspired Claude Code Guidelines
+# Karpathy-Inspired Agent Guidelines
 
 > Check out my new project [Multica](https://github.com/multica-ai/multica) — an open-source platform for running and managing coding agents with reusable skills.
 >
 > Follow me on X: [https://x.com/jiayuan_jy](https://x.com/jiayuan_jy)
 
 A single `CLAUDE.md` file to improve Claude Code behavior, derived from [Andrej Karpathy's observations](https://x.com/karpathy/status/2015883857489522876) on LLM coding pitfalls.
+
+## Purpose of This Fork
+
+This fork keeps the original Claude Code guidelines and adds a personalized Codex version in [`.codex/AGENTS.md`](.codex/AGENTS.md). The Codex file adapts the same caution-first principles for Codex agents, with additional guidance around token budgets, checkpoints, reading before writing, and failing loudly when work is incomplete or uncertain.
+
+Use [`.codex/AGENTS.md`](.codex/AGENTS.md) when you want these guidelines to apply to Codex in this repository, or copy its contents into another project's `AGENTS.md`.
 
 English | [简体中文](./README.zh.md)
 
@@ -165,6 +171,15 @@ For project-specific rules, add sections like:
 These guidelines bias toward **caution over speed**. For trivial tasks (simple typo fixes, obvious one-liners), use judgment — not every change needs the full rigor.
 
 The goal is reducing costly mistakes on non-trivial work, not slowing down simple tasks.
+
+## Credits
+
+This repository is a fork of [`multica-ai/andrej-karpathy-skills`](https://github.com/multica-ai/andrej-karpathy-skills), which packages guidelines inspired by [Andrej Karpathy's observations](https://x.com/karpathy/status/2015883857489522876) about common LLM coding-agent failure modes.
+
+The Codex-specific customization in [`.codex/AGENTS.md`](.codex/AGENTS.md) was also informed by these write-ups about adapting Karpathy's `CLAUDE.md` guidance:
+
+- [Karpathy's Claude.md](https://www.mager.co/blog/2026-05-22-karpathy-claude-md/) by Mager
+- [Karpathy Claude.md Rules](https://www.aibuilderclub.com/blog/karpathy-claude-md-rules) by AI Builder Club
 
 ## License
 
